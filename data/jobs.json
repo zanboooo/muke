@@ -1,5 +1,5 @@
 {
- "stamp": "2027-01-01",
+ "stamp": "2027-01-02",
  "cvForm": "https://mukestar.jp.larksuite.com/share/base/form/shrjpgDWfZ1dEoZGg1MNuqgToPc",
  "links": {
   "主播": {
@@ -77,7 +77,7 @@
    "cn": "翻译",
    "id": "Penerjemah",
    "goal": 2,
-   "urgent": true,
+   "urgent": false,
    "track": "P 专业技术轨",
    "open": true,
    "hue": 335,
